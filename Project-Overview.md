@@ -17,7 +17,7 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 
 ## Target Build System
 
-Buildroot will be the preferred build system for setting up the Linux kernel image to be deployed onto the Raspberry Pi board.
+Buildroot will be the preferred build system for setting up the Linux kernel image to be deployed onto the Raspberry Pi boards.
 
 ## Hardware Platform
 
