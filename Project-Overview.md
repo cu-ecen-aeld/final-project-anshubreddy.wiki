@@ -13,7 +13,7 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 
 ### Block Diagram
 
-![image](https://github.com/user-attachments/assets/1c29c69f-4b81-43f2-b7d6-7ca197859ed2)
+![image](https://github.com/user-attachments/assets/fce50049-9589-45fe-97a7-223a0e3c7b59)
 
 ## Target Build System
 
