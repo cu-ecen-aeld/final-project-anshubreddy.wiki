@@ -50,8 +50,8 @@ Other concepts to be used for the project involve using the character driver to 
 
 ## Source Code Organization
 
-* Buildroot for Raspberry Pi Client Zigbee Application: HERE
-* Buildroot for Raspberry Pi Server Zigbee Application: [HERE](https://github.com/cu-ecen-aeld/final-project-anshubreddy)
+* Buildroot for Raspberry Pi Client Zigbee Application: [HERE](https://github.com/anshubreddy/final-project-anshubreddy-client)
+* Buildroot for Raspberry Pi Server Zigbee Application: [HERE](https://github.com/cu-ecen-aeld/final-project-anshubreddy-server)
 * Implementation for interfacing sensors: HERE
 
 ## Group Overview
