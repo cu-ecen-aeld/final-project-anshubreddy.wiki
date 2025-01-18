@@ -24,14 +24,20 @@ Buildroot will be the preferred build system for setting up the Linux kernel ima
 The following hardware to be used for this project involves:
 
 * Raspberry Pi 3B (2x)
-* Humidity Sensor
-* Temperature Sensor
+* Humidity Sensor (BME280)
+* Temperature Sensor (BME280)
+* XBee modules (2x)
+* XBee breakbout boards/adapters (2x)
+* Jumper wires
+* USB cables
 
 ## Open Source Projects Used
 
 ## Previously Discussed Content
 
-The Assignment #4 repo will serve as the foundation for the project with the necessary modifications included and utilized.
+The [buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base) which was used in the Assignment #4 and #5 repos will serve as the foundation for the project with the necessary modifications included and utilized.
+
+Other concepts to be used for the project involve using the character driver to interact with the specified device along with timers and scripting.
 
 ## New Content
 
@@ -44,10 +50,18 @@ The Assignment #4 repo will serve as the foundation for the project with the nec
 
 ## Source Code Organization
 
+Buildroot for Raspberry Pi Client Zigbee Application: HERE
+Buildroot for Raspberry Pi Server Zigbee Application: HERE
+Implementation for interfacing sensors: HERE
+
 ## Group Overview
 
 Anshumaan Reddy
 
 ## Schedule Page
 
+Link to project schedule: [Schedule](https://github.com/users/anshubreddy/projects/1/views/1)
+
 ## Video Links
+
+Wiki page is HERE
