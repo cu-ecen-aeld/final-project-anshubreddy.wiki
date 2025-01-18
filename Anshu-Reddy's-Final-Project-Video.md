@@ -1,1 +1,7 @@
 # Overview
+
+# Video
+
+## Obstacles
+
+## Takeaways
