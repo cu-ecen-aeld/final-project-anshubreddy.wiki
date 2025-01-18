@@ -52,7 +52,7 @@ Other concepts to be used for the project involve using the character driver to 
 
 * Buildroot for Raspberry Pi Client Zigbee Application: [HERE](https://github.com/anshubreddy/final-project-anshubreddy-client)
 * Buildroot for Raspberry Pi Server Zigbee Application: [HERE](https://github.com/cu-ecen-aeld/final-project-anshubreddy-server)
-* Implementation for interfacing sensors: HERE
+* Implementation for interfacing with the hardware: [HERE](https://github.com/anshubreddy/final-project-hw)
 
 ## Group Overview
 
