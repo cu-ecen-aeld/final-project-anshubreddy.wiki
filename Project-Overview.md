@@ -71,4 +71,4 @@ Link to project schedule: [Schedule](https://github.com/users/anshubreddy/projec
 
 ## Video Links
 
-Wiki page is HERE
+Wiki page is [HERE](https://github.com/cu-ecen-aeld/final-project-anshubreddy/wiki/Anshu-Reddy's-Final-Project-Video)
