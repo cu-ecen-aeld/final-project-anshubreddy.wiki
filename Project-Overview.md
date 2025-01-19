@@ -9,7 +9,7 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 * Build appropriate Linux images for Raspberry Pi hardware.
 * Develop Zigbee client and server applications.
 * Integration of Zigbee applications with Linux build.
-* Interfacing sensors and exploring device drivers required for different interfaces.
+* Interfacing sensor and exploring respective device driver required for interface.
 
 ### Block Diagram
 
