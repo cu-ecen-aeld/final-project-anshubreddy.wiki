@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is aimed towards monitoring the temperature and humidity of a standard greenhouse by utilizing two Raspberry Pi 3B boards. To achieve this, the data would be read from #2 BME280 sensors, one which tracks temperature and the other which tracks humidity, from the client Raspberry Pi board and then transmitted to the server Raspberry Pi board via the Zigbee protocol. From there, the server Raspberry Pi board will receive the data and display it via LCD. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
+This project is aimed towards monitoring the temperature and humidity of a standard greenhouse by utilizing two Raspberry Pi 3B boards. To achieve this, the data would be read from a BME280 sensor, which tracks both temperature and humidity, through the client Raspberry Pi board and then transmitted to the server Raspberry Pi board via the Zigbee protocol. From there, the server Raspberry Pi board will receive the data and display it via LCD. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
 
 ### Project Goals
 
@@ -13,7 +13,7 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 
 ### Block Diagram
 
-![image](https://github.com/user-attachments/assets/fce50049-9589-45fe-97a7-223a0e3c7b59)
+![image](https://github.com/user-attachments/assets/d86fa3dc-b3f8-44dd-983f-5827be182522)
 
 ## Target Build System
 
@@ -24,8 +24,7 @@ Buildroot will be the preferred build system for setting up the Linux kernel ima
 The following hardware to be used for this project involves:
 
 * Raspberry Pi 3B (2x)
-* Humidity Sensor (BME280)
-* Temperature Sensor (BME280)
+* Humidity and Temperature Sensor (BME280)
 * XBee modules (2x)
 * XBee breakbout boards/adapters (2x)
 * Jumper wires
@@ -45,10 +44,10 @@ Other concepts to be used for the project involve using the character driver to 
 ## New Content
 
 * Customizing Buildroot Images for Raspberry Pi: Exploring Buildroot's capabilities for creating custom Linux image for Raspberry Pi 3B boards
-* Interfacing sensors: Working with sensors in Buildroot
+* Interfacing BME280 sensor: Working with sensor in Buildroot
 * Developing Zigbee applications: Installing and using Zigbee for server-client communication
 * Python Scripts: Writing Python to establish sever-client communication in user space
-* I2C/SPI Drivers: Configuring and using I2C and SPI protocols to read sensor data
+* I2C Driver: Configuring and using I2C protocol to read sensor data
 * LCD: Configuring and using LCD to display sensor data
 
 ## Shared Material
