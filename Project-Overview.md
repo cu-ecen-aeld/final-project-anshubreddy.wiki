@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is aimed towards monitoring the temperature and humidity of a standard greenhouse by utilizing two Raspberry Pi 3B boards. The main objective of this project is to read data from a BME280 sensor, which provides both temperature and humidity readings, and transmit the data to another Raspberry Pi via the Zigbee protocol. The second Raspberry Pi will receive the data and display it via LCD. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
+This project is aimed towards monitoring the temperature and humidity of a standard greenhouse by utilizing two Raspberry Pi 3B boards. To achieve this, the data would be read from #2 BME280 sensors, one which tracks temperature and the other which tracks humidity, from the client Raspberry Pi board and then transmitted to the server Raspberry Pi board via the Zigbee protocol. From there, the server Raspberry Pi board will receive the data and display it via LCD. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
 
 ### Project Goals
 
