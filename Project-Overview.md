@@ -15,6 +15,10 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 
 ![image](https://github.com/user-attachments/assets/d86fa3dc-b3f8-44dd-983f-5827be182522)
 
+### Motivation
+
+A greenhouse is a controlled environment designed to optimize plant growth by managing factors such as temperature and humidity. It provides a protective barrier against adverse weather conditions and pests, ensuring a stable and favorable climate for cultivating a wide variety of plants. This design helps simulate such a scenario by leveraging open-source tools such as Buildroot and Zigbee along with the integration of the BME280 sensor, which can achieve real-time monitoring of critical environmental parameters.
+
 ## Target Build System
 
 Buildroot will be the preferred build system for setting up the Linux kernel image to be deployed onto the Raspberry Pi boards.
