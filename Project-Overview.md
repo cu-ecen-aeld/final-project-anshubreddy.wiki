@@ -56,7 +56,10 @@ Other concepts to be used for the project involve using the character driver to 
 
 ## Shared Material
 
-Not Applicable
+* Project involves Buildroot setup
+* Enabling I2C for BME280: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c
+* BME280 Sensor Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout.pdf
+* Raspberry Pi Buildroot Support: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
 
 ## Source Code Organization
 
