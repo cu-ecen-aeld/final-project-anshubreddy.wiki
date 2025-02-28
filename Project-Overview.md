@@ -50,7 +50,6 @@ Other concepts to be used for the project involve using the character driver to 
 * Customizing Buildroot Images for Raspberry Pi: Exploring Buildroot's capabilities for creating custom Linux image for Raspberry Pi 3B boards
 * Interfacing BME280 sensor: Working with sensor in Buildroot
 * Developing Zigbee applications: Installing and using Zigbee for server-client communication
-* Python Scripts: Writing Python to establish sever-client communication in user space
 * I2C Driver: Configuring and using I2C protocol to read sensor data
 * LCD: Configuring and using LCD to display sensor data
 
