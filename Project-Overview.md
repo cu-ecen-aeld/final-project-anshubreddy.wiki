@@ -58,6 +58,60 @@ The [buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base)
 * BME280 Sensor Datasheet: https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout.pdf
 * Raspberry Pi Buildroot Support: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
 
+## Reference Links
+
+https://www.digi.com/resources/documentation/digidocs/90002002/
+
+https://xbplib.readthedocs.io/en/stable/
+
+https://learn.adafruit.com/xbee-modules-with-raspberry-pi/
+
+https://github.com/digidotcom/xbee-python/
+
+https://www.digi.com/resources/documentation/digidocs/90001539/
+
+https://learn.sparkfun.com/tutorials/xbee-zigbee-guide/
+
+https://www.digi.com/resources/documentation/digidocs/90002002/
+
+https://xbplib.readthedocs.io/en/stable/
+
+https://learn.adafruit.com/xbee-modules-with-raspberry-pi/
+
+https://github.com/digidotcom/xbee-python/
+
+https://www.digi.com/resources/documentation/digidocs/90001539/
+
+https://learn.sparkfun.com/tutorials/xbee-zigbee-guide/
+
+https://learn.sparkfun.com/tutorials/bme280-breakout-hookup-guide
+
+https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout
+
+https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/#documents
+
+https://github.com/BoschSensortec/BME280_SensorAPI
+
+https://github.com/adafruit/Adafruit_BME280_Library
+
+https://randomnerdtutorials.com/bme280-sensor-arduino-pressure-temperature-humidity/
+
+https://create.arduino.cc/projecthub/learnrobotics/arduino-bme280-sensor-how-to-c0209a
+
+https://www.raspberrypi.org/documentation/hardware/raspberrypi/i2c/README.md
+
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
+
+https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concepts/c_rpi_xbee.htm%3FTocPath%3D_____2
+
+https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout/wiring-and-test
+
+https://github.com/pimoroni/bme280-python
+
+https://buildroot.org/downloads/manual/manual.html#hardware
+
+https://lists.buildroot.org/pipermail/buildroot/2019-January/240845.html
+
 ## Source Code Organization
 
 * Buildroot for Raspberry Pi Client: [HERE](https://github.com/anshubreddy/final-project-anshubreddy-client)
