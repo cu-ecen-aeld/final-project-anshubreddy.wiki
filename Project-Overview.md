@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is aimed towards monitoring the temperature and humidity of a standard greenhouse by utilizing two Raspberry Pi 3B boards. To achieve this, the data would be read from a BME280 sensor, which tracks both temperature and humidity, through the client Raspberry Pi board and then transmitted to the server Raspberry Pi board via the Zigbee protocol. From there, the server Raspberry Pi board will receive the data and display it via LCD. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
+The project's goal is to demonstrate that sensor data about temperature and humidity can be observed and communicated by utilizing two Raspberry Pi 3B boards. Moreover, this transference of sensor data can be done using a low-power wireless protocol like Zigbee. This overall capability can be used in greenhouses. To achieve this goal, the data is read from a BME280 sensor, which tracks both temperature and humidity, through the client Raspberry Pi board and then is transmitted to the server Raspberry Pi board via Zigbee. The Linux kernel image will be built through Buildroot for the Raspberry Pi hardware.
 
 ### Project Goals
 
@@ -17,7 +17,7 @@ This project is aimed towards monitoring the temperature and humidity of a stand
 
 ### Motivation
 
-A greenhouse is a controlled environment designed to optimize plant growth by managing factors such as temperature and humidity. It provides a protective barrier against adverse weather conditions and pests, ensuring a stable and favorable climate for cultivating a wide variety of plants. This design helps simulate such a scenario by leveraging open-source tools such as Buildroot and Zigbee along with the integration of the BME280 sensor, which can achieve real-time monitoring of critical environmental parameters.
+A greenhouse is a controlled environment designed to optimize plant growth by managing factors such as temperature and humidity. It provides a protective barrier against adverse weather conditions and pests, ensuring a stable and favorable climate for cultivating a wide variety of plants. This design shows a capability that can be leveraged to build larger systems for greenhouses.
 
 ## Target Build System
 
@@ -42,8 +42,6 @@ The following hardware to be used for this project involves:
 ## Previously Discussed Content
 
 The [buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base) which was used in the Assignment #4 and #5 repos will serve as the foundation for the project with the necessary modifications included and utilized.
-
-Other concepts to be used for the project involve using the character driver to interact with the specified device as described from Assignment #7 up to Assignment #9 along with timers and scripting.
 
 ## New Content
 
