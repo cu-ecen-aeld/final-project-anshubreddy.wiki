@@ -4,7 +4,7 @@ This page is a summary of the issues related to the project along with a link to
 
 # Video
 
-Link to video demonstration:
+Link to video demonstration: [LINK](https://youtu.be/55NEnxqbN_M)
 
 ## Obstacles
 
